@@ -6,5 +6,5 @@
 
 ### 📞 Contact:
 - Email: [tharushinimnadee19@gmail.com](mailto:tharushinimnadee19@gmail.com)
-- LinkedIn: [Tharushi's LinkedIn](www.linkedin.com/in/tharushinimnadi)
+- LinkedIn: [Tharushi's LinkedIn](https://www.linkedin.com/in/t-nimnadi/)
 
