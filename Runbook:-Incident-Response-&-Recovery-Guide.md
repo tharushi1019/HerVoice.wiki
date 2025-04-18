@@ -110,7 +110,6 @@ echo "$SECRET" | base64 -d > secret.json
 | Role         | Name       | Contact               |
 |--------------|------------|------------------------|
 | Developer    | Tharushi   | [GitHub Profile](https://github.com/tharushi1019) |
-| Firebase Admin | Tharushi   | Firebase Console access |
 
 
 
