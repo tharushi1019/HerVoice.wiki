@@ -1,5 +1,3 @@
-# 📘 Lessons Learned & Future Plans
-
 ## 💡 Discussion of Challenges & Lessons Learned
 
 During the development and deployment of the **HerVoice** mobile application, several technical and operational challenges were encountered. These experiences offered valuable insights and learning opportunities that strengthened the app's DevOps pipeline, development quality, and delivery workflow.
