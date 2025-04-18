@@ -1,5 +1,3 @@
-# Deployment Instructions
-
 ## 🔧 CI/CD Pipeline (GitHub Actions)
 A CI workflow is set up at `.github/workflows/android.yml` which:
 
